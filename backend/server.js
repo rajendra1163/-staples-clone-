@@ -24,9 +24,7 @@ app.use(express.urlencoded({ extended: true }));
 
 // MongoDB Connection
 mongoose.connect(MONGO_URL, {
-  dbName: DB_NAME,
-  useNewUrlParser: true,
-  useUnifiedTopology: true
+  dbName: DB_NAME
 })
 .then(() => {
   console.log('✓ MongoDB connected successfully');
